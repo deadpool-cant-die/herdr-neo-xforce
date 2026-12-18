@@ -15,7 +15,7 @@ On macOS or Linux, run these commands while Herdr is open. They download the the
 ```sh
 dir="${HERDR_APP_HOME:-$HOME/.config/herdr-app}/themes"
 mkdir -p "$dir"
-curl -fL https://github.com/deadpool-cant-die/herdr-neo-xforce/releases/download/v0.1.0/neo-xforce.json -o "$dir/neo-xforce.json"
+curl -fL https://github.com/justn-hyeok/herdr-neo-xforce/releases/download/v0.1.0/neo-xforce.json -o "$dir/neo-xforce.json"
 herdr-app do app.theme --name neo-xforce
 ```
 
